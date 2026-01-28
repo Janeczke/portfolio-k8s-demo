@@ -1,0 +1,13 @@
+# Global
+.env
+.env.*
+.DS_Store
+
+# Docker
+*.log
+
+# Node (jeśli ktoś odpali coś w root)
+node_modules
+
+# Kubernetes
+*.local.yaml
